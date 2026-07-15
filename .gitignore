@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+
+# 环境配置（含 API Key）
+.env
+.venv/
+env/
+
+# Conda
+environment.yaml
+
+# 对话历史导出
+history/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
